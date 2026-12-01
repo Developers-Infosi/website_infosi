@@ -1,7 +1,7 @@
 
 <section id="pre_footer">
     <div class="row">
-        <div class="col-lg-2">CLOUD NACIONAL</div>
+        <div class="col-lg-2">Cloud Nacional</div>
 
         <div class="col-lg-3" >Alojamento no Centro Nacional de Dados</div>
 
@@ -10,14 +10,14 @@
         <div class="col-lg-3">Certificados digitais e Carimbo do Tempo</div>
 
         <div class="col-lg-2">
-            REGISTO DE EMPRESAS TIC
+            Registo de Empresas TIC
         </div>
     </div>
 </section>
 
 
 <footer>
-    <div id="img_section"><img src="/site/assets/favicon/BolaInfosi-removebg-preview.png" width="30" />  > Serviços</div>
+    <div id="img_section"></div>
    <div  class="row div_inner justify-content-center d-flex align-items-center">
 
     <div class="col-lg-2 col-md-6 col-sm-12">
@@ -111,7 +111,7 @@
    <div class="">
     <div class="row d-flex justify-content-between align-items-center last_part_footer">
        <div class="col-lg-8 col-md-12 col-sm-12 mb-3"> <span>&copy;2026, INFOSI, Instituto Nacional de Fomento da Socidade da Informação, Rua 17 de Setembro, 59, Cidade Alta, Luanda, geral@infosi.gov.ao</span></div>
-       <div class="col-lg-4 col-md-12 col-sm-12 mb-3"> <span class="pen_span">Termos de serviço</span> <span>Política de privacidade</span></div>
+       <div class="col-lg-4 col-md-12 col-sm-12 mb-3"> <span class="pen_span"><a href="#">Termos de serviço</a></span> <span><a href="{{ route("site.policyPrivacy") }}">Política de privacidade</a></span></div>
     </div>
 
    </div>

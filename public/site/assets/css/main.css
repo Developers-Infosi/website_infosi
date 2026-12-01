@@ -38,6 +38,7 @@ body {
     margin: 0;
     background-color: var(--bg-color-white);
     overflow-x: hidden;
+    font-family: var(--font-family);
 }
 
 
@@ -597,6 +598,12 @@ footer .last_part_footer span{
     font-size: 13px;
 }
 
+footer .last_part_footer span a{
+    text-decoration: none;
+    color: var(--color-medium-gray);
+    font-size: 13px;
+}
+
 footer .last_part_footer .pen_span::after {
     content: "•";
     margin: 0 8px;
@@ -964,6 +971,7 @@ footer .div_inner ol li{
 }
 
 #image_back .over_information {
+    font-family: var(--font-family);
     position: relative;
     z-index: 1;
     padding: clamp(1.25rem, 4vw, 3rem);
@@ -1048,4 +1056,70 @@ footer .div_inner ol li{
         min-height: auto;
         padding: 1rem .75rem;
     }
+}
+
+
+/*Inner Page*/
+#privacy_police {
+    text-align: justify;
+    hyphens:auto;
+    -webkit-hyphens:auto;
+}
+#hero_inner_page{
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 400px;
+    padding: 50px 1.5rem;
+    background: url('/site/assets/images/won_in_datacenter.jpg') center / cover no-repeat;
+    border-radius: 1rem;
+    font-family: var(--font-family);
+
+
+}
+
+#hero_inner_page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(194, 87, 12, 0.7), rgba(0, 0, 0, 0.7));
+    border-radius: inherit;
+}
+
+
+#privacy_police .links_item ul{
+    list-style: none;
+}
+
+
+#privacy_police .links_item ul li {
+    color: var(--color-orange-fired);
+
+}
+
+#privacy_police .em_items em{
+    display: block;
+}
+
+
+#privacy_police div h4 {
+    color: var(--color-black-carbon);
+    font-weight: 700;
+}
+
+
+#hero_inner_page h4 {
+    position: absolute;
+    color: var(--bg-color-white);
+}
+
+
+
+
+#hero_inner_page h4::before {
+    content: "•";
+    margin: 0 8px;
+    color:var(--bg-color-white);
 }
