@@ -7,7 +7,7 @@
 
         <div class="col-lg-2">Homologação de Software</div>
 
-        <div class="col-lg-3">Certificados digitais e Carimbo do Tempo</div>
+        <div class="col-lg-3">Certificados Digitais e Carimbo do Tempo</div>
 
         <div class="col-lg-2">
             Registo de Empresas TIC
