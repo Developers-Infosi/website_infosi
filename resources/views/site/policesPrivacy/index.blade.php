@@ -4,7 +4,6 @@
 
 <section class="container-fluid">
      <div id="hero_inner_page" class="mt-3">
-
        <h4>Políticas e Privacidade</h4>
     </div>
 </section>
