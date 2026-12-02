@@ -265,7 +265,7 @@ div ul li  {
     gap: .75rem;
 }
 
-#btns a {
+#btns button {
     border-radius:2rem;
     text-decoration: none;
     padding: .6rem 1rem;
@@ -275,28 +275,37 @@ div ul li  {
 }
 
 
-#btns a:nth-child(1) {
+#btns button:nth-child(1) {
     background-color: var(--color-black-carbon);
     color: var(--bg-color-white);
     border:none;
 }
 
-#btns a:nth-child(1):hover {
+#btns button:nth-child(1):hover {
     color: var(--color-black-carbon);
     border: 1px solid var(--color-medium-gray);
     background: var(--bg-color-white);
 }
 
-#btns a:nth-child(2), #btns a:nth-child(3) {
+#btns button:nth-child(2), #btns button:nth-child(3) {
     color: var(--color-black-carbon);
     border: 1px solid var(--color-medium-gray);
 }
 
-#btns a:nth-child(2):hover, #btns a:nth-child(3):hover {
+#btns button:nth-child(2):hover, #btns button:nth-child(3):hover {
     background-color: var(--color-black-carbon);
     color: var(--bg-color-white);
     border:none;
 }
+
+
+#btns button:nth-child(2):active, #btns button:nth-child(3):active {
+    background: var(--color-black-carbon);
+    color: var(--bg-color-white);
+    border:none;
+}
+
+
 
 
 
@@ -870,6 +879,10 @@ footer .div_inner ol li{
 /* Tablet pequeno e celular (< 768px) */
 @media (max-width: 767.98px) {
 
+
+
+
+
     #hero_img img {
         max-width: 100%;
     }
@@ -915,6 +928,9 @@ footer .div_inner ol li{
 
 /* Celular (< 576px) */
 @media (max-width: 575.98px) {
+
+
+
     #form_area {
         padding: .75rem;
         border-radius: .75rem;
@@ -1089,6 +1105,14 @@ footer .div_inner ol li{
 }
 
 
+#hero_inner_page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
 #privacy_police .links_item ul{
     list-style: none;
 }
@@ -1097,6 +1121,13 @@ footer .div_inner ol li{
 #privacy_police .links_item ul li {
     color: var(--color-orange-fired);
 
+}
+
+
+#privacy_police .links_item ul li::before {
+    content: "->";
+    margin: 0 8px;
+    color: var(--color-orange-fired);
 }
 
 #privacy_police .em_items em{
@@ -1113,13 +1144,18 @@ footer .div_inner ol li{
 #hero_inner_page h4 {
     position: absolute;
     color: var(--bg-color-white);
+    font-size: 50px;
 }
 
 
-
-
-#hero_inner_page h4::before {
-    content: "•";
-    margin: 0 8px;
-    color:var(--bg-color-white);
+@media (max-width: 575.98px) {
+    #hero_inner_page h4 {
+    position: absolute;
+    color: var(--bg-color-white);
+    font-size: 25px;
 }
+
+}
+
+
+/*Tabs*/

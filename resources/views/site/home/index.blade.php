@@ -139,18 +139,22 @@
 
 
 <section class="container">
-    <div class="d-flex align-items-center justify-content-center my-5">
+
+    <div class="tabs" data-tabs>
+    <div class="d-flex align-items-center justify-content-center my-5 tab-list" role="tablist" aria-label="sections">
         <div id="btns">
-            <a href="#">Cloud e Alojamento</a>
-            <a href="#">Registo de Empresa</a>
-            <a href="#">Homologação de Software</a>
+            <button role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Cloud e Alojamento</button>
+            <button role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false">Registo de Empresa</button>
+            <button role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false">Homologação de Software</button>
         </div>
     </div>
 
 
-    <div id="hosting" class="row g-4 my-5 justify-content-center">
+    <div id="hosting" class="">
 
-    <div class="col-12 col-md-6">
+        <div class="tab-panel row g-4 my-5 justify-content-center" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+
+        <div class="col-12 col-md-6 ">
         <div class="hosting_item h-100 py-5 px-4">
 
 
@@ -170,7 +174,7 @@
         </div>
     </div>
 
-    <div class="col-12 col-md-6">
+    <div class="col-12 col-md-6 ">
         <div class="hosting_item h-100 py-5 px-4">
 
             <div class="orange_area" id="right_side">
@@ -191,13 +195,62 @@
         </div>
     </div>
 
+
+        </div>
+
+
+
+    <div class="tab-panel col-12 col-md-6" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+         <div class="hosting_item h-100 py-5 px-4">
+
+            <div class="orange_area" id="right_side">
+                <img src="/site/assets/images/backnew.jpg" class="img-fluid" alt="" />
+
+                  <span class="text_below">
+                    <i class="bi bi-pencil-square"></i>  <span>Registo de Empresa</span>
+                    </span>
+            </div>
+
+            <div class="text_area">
+
+                <h4 class="my-3">Registo de Empresas</h4>
+                <p>Entidade pública com autonomia administrativa, financeira e patrimonial, que impulsiona a modernização tecnológica e certifica a aptidão e capacidade técnica de aplicações de TI (Decreto Presidencial nº 86/16, de 20 de Abril).</p>
+                <a target="_blank" href="https://registo.infosi.gov.ao/login">Aceder o Portal de Registo de Empresas</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="tab-panel col-md-6 col-12" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+         <div class="hosting_item h-100 py-5 px-4">
+
+            <div class="orange_area" id="right_side">
+                <img src="/site/assets/images/homoIog.jpg" class="img-fluid" alt="" />
+
+                  <span class="text_below">
+                    <i class="bi bi-clipboard2-check-fill"></i>  <span>Sistema Homologado</span>
+                    </span>
+            </div>
+
+            <div class="text_area">
+
+                <h4 class="my-3">Homologação de Software</h4>
+                <p>Avaliação da arquitetura, portabilidade e controlos do software, para obter autorização de uso em instituições públicas e privadas (Decreto Presidencial nº 135/21, art. 6º).</p>
+                <a target="_blank" href="https://infosi.gov.ao/login">Aceder o Portal de Homologação</a>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
 </div>
 </section>
 
 
 <section id="world_technology" class="container  my-5">
     <div>
-        <h2 class="my-2">Os seus sistemas , online em minutos com a Cloud Nacional</h2>
+        <h2 class="my-5">Os seus sistemas , online em minutos com a Cloud Nacional</h2>
         <div id="hero_img">
             <img src="/site/assets/images/Banner Globo IT.PNG" class="img-fluid" />
         </div>

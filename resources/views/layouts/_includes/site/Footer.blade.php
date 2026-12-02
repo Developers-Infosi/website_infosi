@@ -118,6 +118,111 @@
 
 </footer>
 
+<script>
+    const firstButton = document.getElementById('tab-1');
+    const secondButton = document.getElementById('tab-2');
+    const thirdButton = document.getElementById('tab-3');
+
+    secondButton.addEventListener('click', ()=>{
+        firstButton.style.background="#FFF";
+        firstButton.style.border="1px solid #B9B4AF";
+        firstButton.style.color="#25211D";
+
+        thirdButton.style.background="#FFF";
+        thirdButton.style.border="1px solid #B9B4AF";
+        thirdButton.style.color="#25211D";
+
+
+        secondButton.style.background="#25211D";
+        secondButton.style.color="#FFF";
+        secondButton.style.border="none";
+    });
+
+
+       thirdButton.addEventListener('click', ()=>{
+
+        secondButton.style.background="#FFF";
+        secondButton.style.border="1px solid #B9B4AF";
+        secondButton.style.color="#25211D";
+
+        firstButton.style.background="#FFF";
+        firstButton.style.border="1px solid #B9B4AF";
+        firstButton.style.color="#25211D";
+
+
+        thirdButton.style.background="#25211D";
+        thirdButton.style.color="#FFF";
+        thirdButton.style.border="none";
+
+    });
+
+
+    firstButton.addEventListener('click', ()=>{
+
+        secondButton.style.background="#FFF";
+        secondButton.style.border="1px solid #B9B4AF";
+        secondButton.style.color="#25211D";
+
+        thirdButton.style.background="#FFF";
+        thirdButton.style.border="1px solid #B9B4AF";
+        thirdButton.style.color="#25211D";
+
+
+        firstButton.style.background="#25211D";
+        firstButton.style.color="#FFF";
+        firstButton.style.border="none";
+
+    });
+</script>
+
+
+<script>
+    class Tabs {
+
+    constructor(root) {
+        this.tabs = [...root.querySelectorAll('[role="tab"]')];
+        this.panels = this.tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+
+        this.tabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => this.select(i));
+        tab.addEventListener('keydown', e => this.onKey(e, i));
+        });
+
+        // Abrir o tab indicado no hash (ex.: #panel-2)
+        const idx = this.panels.findIndex(p => '#' + p.id === location.hash);
+        if (idx > -1) this.select(idx, false);
+    }
+
+    select(index, focus = true) {
+        this.tabs.forEach((tab, i) => {
+        const active = i === index;
+        tab.setAttribute('aria-selected', active);
+        tab.tabIndex = active ? 0 : -1;
+        this.panels[i].hidden = !active;
+        });
+        if (focus) this.tabs[index].focus();
+        history.replaceState(null, '', '#' + this.panels[index].id);
+    }
+
+    onKey(e, i) {
+        const last = this.tabs.length - 1;
+        const map = {
+        ArrowRight: i === last ? 0 : i + 1,
+        ArrowLeft: i === 0 ? last : i - 1,
+        Home: 0,
+        End: last,
+        };
+        if (e.key in map) {
+        e.preventDefault();
+        this.select(map[e.key]);
+        }
+    }
+
+}
+
+    document.querySelectorAll('[data-tabs]').forEach(el => new Tabs(el));
+
+</script>
 
 <script>
     const input = document.getElementById('search');
