@@ -257,7 +257,7 @@
     </div>
     <div class="boxes row">
 
-        <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="col-lg-4 col-md-6 col-sm-12" id="create_server">
             <h4>Crie o seu servidor</h4>
             <p>
                 Escolha o sistema operativo e os recursos. O <br/>
@@ -266,7 +266,7 @@
             </p>
         </div>
 
-        <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="col-lg-4 col-md-6 col-sm-12" id="increase_cpu">
             <h4>Escale quando precisar</h4>
             <p>
                 Aumente CPU, memória e armazenamento à <br/>
@@ -274,7 +274,7 @@
             </p>
         </div>
 
-         <div class="col-lg-4 col-md-6 col-sm-12">
+         <div class="col-lg-4 col-md-6 col-sm-12" id="monitoring">
             <h4>Monitorização Permanente</h4>
             <p>
                Equipa técnica do INFOSI a acompanhar a <br/> infra-estrutura  24 horas por dia com cópias de  <br/>
@@ -290,10 +290,9 @@
     </div>
 </section>
 
-<section class="container-fluid my-5">
+<section class="container-fluid my-5" id="count_on_us">
       <div class="text-center my-5">
         <h2>Conte com o INFOSI  todos os dias, a toda a hora</h2>
-
     </div>
     <div id="image_back">
 
