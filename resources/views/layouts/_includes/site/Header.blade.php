@@ -25,6 +25,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <script>
+window.PONTOS = [
+  { provincia: "Luanda",   tipo: "online", nome: "Nome do ponto Angola Online" },
+  { provincia: "Luanda",   tipo: "centro", nome: "Nome do centro N'gola Digital" },
+  { provincia: "Benguela", tipo: "online", nome: "Outro ponto" }
+];
+</script>
+
 </head>
 <body>
 

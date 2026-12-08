@@ -15,7 +15,7 @@
     </div>
 
 
-    <div class="row d-flex align-items-center mt-5">
+    <div class="row d-flex align-items-center ">
         <div id="text_section" class="col-lg-6 col-md-12 col-sm-12">
             <span>Capacitação e Literacia Digital</span>
             <h4>Projecto N'gola Digital</h4>
