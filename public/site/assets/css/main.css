@@ -522,6 +522,7 @@ div ul li  {
 
 
 #world_technology .boxes div:nth-child(1) {
+    border-radius:1rem;
     background-color: var(--color-pink-bege);
 }
 
@@ -879,10 +880,6 @@ footer .div_inner ol li{
 /* Tablet pequeno e celular (< 768px) */
 @media (max-width: 767.98px) {
 
-
-
-
-
     #hero_img img {
         max-width: 100%;
     }
@@ -920,9 +917,13 @@ footer .div_inner ol li{
         width: 100%;
     }
 
-    #btns a {
+    #btns button {
         display: block;
         width: 100%;
+    }
+
+    #hosting .hosting_item .text_area a {
+        font-size:13px;
     }
 }
 
@@ -963,6 +964,15 @@ footer .div_inner ol li{
     text-align: center;
     font-weight: 600;
     font-family: var(--font-family);
+}
+
+
+#count_on_us h2{
+    color: var(--color-black-carbon);
+    text-align: center;
+    font-weight: 600;
+    font-family: var(--font-family);
+
 }
 
 /* IMAGE Background */
@@ -1155,7 +1165,305 @@ footer .div_inner ol li{
     font-size: 25px;
 }
 
+
+
 }
 
 
-/*Tabs*/
+/**Social Projects*/
+
+#social_projects_header p {
+    color: var(--color-brown);
+}
+
+
+#social_projects_header span {
+    padding: .5rem 1rem;
+    background: var(--color-hot-marfim);
+    border-radius:1rem;
+    color: var(--color-brown);
+    border: .1rem solid var(--color-medium-gray);
+}
+
+
+#card_item img {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+
+#card_item:hover {
+border: 1px solid var(--color-brown);
+border-radius: 1rem;
+}
+#card_item .card_body {
+    padding:2rem;
+    border: 1.5px solid var(--color-pink-bege);
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius:1rem;
+
+}
+
+#card_item .card_body small {
+    color: var(--color-brown);
+    font-weight:700;
+    display: inline-block;
+    margin-block: .3rem;
+    font-size: 13px;
+}
+
+
+#card_item {
+    border-radius: 1rem;
+}
+
+#card_item .card_body h4 {
+    color: var(--color-black-carbon);
+    font-size:18px;
+    font-weight: 600;
+}
+
+
+#card_item .card_body p {
+    margin-block: .5rem;
+    color: var(--color-hot-carbon);
+}
+
+#card_item .card_body hr {
+    color: var(--color-brown);
+}
+
+
+#alvo {
+    display: flex;
+    gap:1rem;
+}
+
+#alvo div:nth-child(1), #alvo div:nth-child(2) {
+    padding:1rem 1rem;
+    border-radius:.5rem;
+    background-color: var(--color-pink-bege);
+    display: flex;
+    flex-direction: column;
+}
+
+#alvo div:nth-child(1) span:nth-child(1), #alvo div:nth-child(2) span:nth-child(1) {
+    color: var(--color-brown);
+    font-weight: 700;
+    font-size:13px;
+}
+
+#alvo div:nth-child(1) span:nth-child(2), #alvo div:nth-child(2) span:nth-child(2) {
+    color: var(--color-black-carbon);
+    font-weight: 500;
+}
+
+#access a {
+    padding: .5rem 1rem;
+    background-color: var(--color-orange-fired);
+    color: var(--bg-color-white);
+    text-decoration:none;
+    border-radius:.5rem;
+    cursor:pointer;
+    margin-left: auto;
+}
+
+#access a:hover {
+    background-color: var(--color-brown);
+}
+
+#access span {
+    color: var(--color-brown);
+    font-size:13px;
+}
+
+
+/*Ngola Digital*/
+
+#ngola_digital_header a {
+    text-decoration: none;
+    color: var(--color-brown);
+    cursor: pointer;
+}
+
+#text_section {
+
+}
+
+#image_section img{
+    border-radius: 1rem;
+    border: 1px solid var(--color-pink-bege);
+}
+
+#text_section span:nth-child(1) {
+    color: var(--color-brown);
+    font-weight:600;
+    margin-block: .5rem;
+    display: block;
+}
+
+#text_section h4{
+    color: var(--color-black-carbon);
+    font-weight:600;
+    font-size: 25px;
+    margin-block: 1rem;
+}
+
+#text_section p {
+    color: var(--color-hot-carbon);
+    margin-block: 1rem;
+    font-size:15px;
+}
+
+#text_section .span_item {
+    color: var(--color-black-carbon);
+    padding:.2rem 1rem;
+    background-color: var(--color-hot-marfim);
+    border: 1px solid var(--color-pink-bege);
+    font-weight: 500;
+    border-radius:1rem;
+    border: 1px solid #dbd9d9;
+    display: inline-block;
+    margin-block:.5rem;
+}
+
+#text_section .span_item i{
+    color: var(--color-brown);
+}
+
+#information div p{
+    font-size:15px;
+}
+
+#cards_item .cards_item i{
+    color: var(--color-brown);
+    font-weight:500;
+    font-size:25px;
+}
+
+#cards_item .cards_item {
+
+    padding:1rem 1rem;
+    height: 200px;
+    background: var(--color-hot-marfim);
+    border-radius:1rem;
+    border:1px solid #dbd9d9;
+    margin-block: 2rem;
+}
+
+#ficha_project div hr {
+    color: rgb(226 214 206);
+}
+
+#cards_item .cards_item h5 {
+    color: var(--color-black-carbon);
+    font-weight:600;
+    margin-block:.5rem;
+}
+
+#cards_item .cards_item p {
+    color: var(--color-hot-carbon);
+}
+
+#card_objectives ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+}
+
+#card_objectives ul li{
+    color: var(--color-hot-carbon);
+    font-size:15px;
+
+}
+
+
+#card_objectives ul li i{
+    color: var(--color-brown);
+    font-weight:600;
+    font-size: 19px;
+}
+
+
+#ficha_project {
+
+    padding:1.5rem;
+    background: var(--color-hot-marfim);
+    border-radius:1rem;
+    border:1px solid #dbd9d9;
+    margin-block: 2rem;
+
+}
+
+
+#card_white{
+    padding:1rem;
+    background: var(--bg-color-white);
+    border-radius:1rem;
+    border:1px solid #dbd9d9;
+    margin-block: 2rem;
+}
+
+
+#ficha_project h4 {
+    color: var(--color-black-carbon);
+    font-weight:500;
+}
+
+#ficha_project small {
+    display: block;
+    color: var(--color-brown);
+    font-weight:600;
+    font-size:12px;
+    margin-top:1rem;
+}
+
+#ficha_project span {
+    color: var(--color-black-carbon);
+    font-size: 15px;
+    font-weight:500;
+}
+
+#ficha_project .white_space {
+    background: var(--bg-color-white);
+    padding: .1rem .5rem;
+    border-radius:.4rem;
+      border:1px solid #dbd9d9;
+}
+
+#ficha_project .white_space p{
+    font-size: 13px;
+    margin-block:.5rem;
+
+}
+
+#card_white span {
+    color: var(--color-brown);
+    font-size:13px;
+    font-weight:600;
+}
+
+#card_white h5 {
+    color: var(--color-black-carbon);
+    font-weight:600;
+    margin-top:.3rem;
+}
+
+#card_white p{
+    font-size:13px;
+}
+
+#card_white a {
+    color: var(--color-orange-fired);
+    font-weight: 600;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+#white_space small {
+    color: var(--color-orange-fired);
+}

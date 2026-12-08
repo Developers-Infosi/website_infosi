@@ -118,6 +118,34 @@
 
 </footer>
 
+
+<script>
+    const server = document.getElementById('create_server');
+    const cpu= document.getElementById('increase_cpu');
+    const monitoring= document.getElementById('monitoring');
+
+    server.addEventListener('mouseenter', ()=>{
+        server.style.background="#F7F0EE";
+         server.style.borderRadius="1rem";
+        cpu.style.background="#FFF";
+        monitoring.style.background="#FFF";
+    });
+
+    cpu.addEventListener('mouseenter', ()=>{
+        cpu.style.background="#F7F0EE";
+        cpu.style.borderRadius="1rem";
+        monitoring.style.background="#FFF";
+        server.style.background="#FFF";
+    });
+
+    monitoring.addEventListener('mouseenter', ()=>{
+        monitoring.style.background="#F7F0EE";
+        monitoring.style.borderRadius="1rem";
+        cpu.style.background="#FFF";
+        server.style.background="#FFF";
+    });
+</script>
+
 <script>
     const firstButton = document.getElementById('tab-1');
     const secondButton = document.getElementById('tab-2');
