@@ -415,13 +415,13 @@
             <p>Carimbo do Tempo e Chaves Públicas que dão validade legal aos seus documentos e transacções</p>
 
             <span class="contract">
-                <span>contrato_2026.pdf</span>
+                <span>contrato_{{ Date('Y') }}.pdf</span>
                 <span>Assinado</span>
             </span>
 
             <span class="carimbo">
                 <span>Carimbo do tempo</span>
-                <span>07/10/2026 11:02:45</span>
+                <span>{{ Date('d/m/Y') }} {{ Date('h:i:s') }}</span>
             </span>
         </div>
     </div>

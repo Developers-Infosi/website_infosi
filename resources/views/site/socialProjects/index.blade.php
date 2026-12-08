@@ -98,7 +98,7 @@
 
                         <div id="access" class="d-flex align-items-center gap-4">
                             <span>Pontos activos em espaços públicos</span>
-                            <a>Ver Detalhes do projecto <i class="bi bi-arrow-right"></i> </a>
+                            <a href="{{ route("site.angolaOnline") }}">Ver Detalhes do projecto <i class="bi bi-arrow-right"></i> </a>
                         </div>
                     </div>
                 </div>
