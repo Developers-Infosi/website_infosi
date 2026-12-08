@@ -104,6 +104,10 @@
                 </div>
             </div>
 
+
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    @include('extra.map.index')
+                </div>
         </div>
 
     </div>
