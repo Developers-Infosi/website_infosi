@@ -1,6 +1,7 @@
 
 <?php
 
+use App\Http\Controllers\Site\AngolaOnlineController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Site\BlueEconomyController;
 use App\Http\Controllers\Site\ContactController;
@@ -35,7 +36,7 @@ Route::get("/contacto",[ContactController::class, 'index'])->name("site.contact"
 /**N'gola Digital */
 Route::get("/ngola-digital",[NgolaDigitalController::class, 'index'])->name("site.ngolaDigital");
 
-/**N'gola Digital */
+/**Angola Online */
 Route::get("/angola-online",[AngolaOnlineController::class, 'index'])->name("site.angolaOnline");
 
 

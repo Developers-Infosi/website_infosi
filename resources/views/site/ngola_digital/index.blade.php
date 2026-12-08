@@ -138,7 +138,7 @@
 
             <div id="card_white">
                 <span>Outro projecto social</span>
-                <h5>Angola Online</h5>
+                <h5>Projecto Angola Online</h5>
                 <p>Conheça a rede nacional de pontos de acesso Wi-Fi gratuitos em espaços públicos.</p>
                 <a href="{{ route("site.angolaOnline") }}">Ver detalhes do Angola Online <i class="bi bi-arrow-right"></i> </a>
             </div>
