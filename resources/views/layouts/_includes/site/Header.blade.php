@@ -140,6 +140,11 @@
         { provincia: "Huambo",   tipo: "online", nome: "Largo Dr. Agostinho Neto - Huambo" },
         { provincia: "Huambo",   tipo: "online", nome: "Largo da Administração  - Caala" },
 
+        { provincia: "Huíla",   tipo: "online", nome: "Caminhos de Ferro de Moçamedes" },
+        { provincia: "Huíla",   tipo: "online", nome: "Largo da Sé Catedral" },
+        { provincia: "Huíla",   tipo: "online", nome: "Pátio da Faculdade de Medicina" },
+        { provincia: "Huíla",   tipo: "online", nome: "Edifício do Governo Provincial" },
+
         { provincia: "Huambo",   tipo: "centro", nome: "Escola Comandante Bula" },
 
         { provincia: "Icolo e Bengo",   tipo: "online", nome: "Espaço Aplausos - Sequele" },
@@ -215,8 +220,9 @@
         { provincia: "Luanda",   tipo: "online", nome: "Largo Tourada - Kilamba Kiaxi" },
         { provincia: "Luanda",   tipo: "online", nome: "Bibilioteca Vila Alice - Rangel" },
         { provincia: "Luanda",   tipo: "online", nome: "Centro Comunitario da Fubú - Talatona" },
-        { provincia: "Luanda",   tipo: "online", nome: "Lar kuzola - Mainga" },
-        { provincia: "Luanda",   tipo: "online", nome: "Mediateca 28 de Agosto - Mainga" },
+        { provincia: "Luanda",   tipo: "online", nome: "Lar kuzola - Maianga" },
+        { provincia: "Luanda",   tipo: "online", nome: "Mediateca 28 de Agosto - Maianga" },
+        { provincia: "Luanda",   tipo: "online", nome: "Bibilioteca Samba - Samba" },
         { provincia: "Luanda",   tipo: "online", nome: "Centro Médico do Cassequel - Kilamba Kiaxi" },
         { provincia: "Luanda",   tipo: "online", nome: "FAPA - Maianga" },
         { provincia: "Luanda",   tipo: "online", nome: "Igreja Santana - Kilamba Kiaxi" },
@@ -263,6 +269,7 @@
         { provincia: "Luanda",   tipo: "online", nome: "Largo dos Pescadores - Cacuaco" },
         { provincia: "Luanda",   tipo: "online", nome: "Centro Cultural de Cacuaco - Cacuaco" },
         { provincia: "Luanda",   tipo: "online", nome: "Instituto Politecnico de Administração Serviços Nº 2066 Ramiros - Benfica" },
+         { provincia: "Luanda",   tipo: "online", nome: "Centro Cultural de Cacuaco - Cacuaco-sede" },
         { provincia: "Luanda",   tipo: "online", nome: "Centro De Saúde Dikanza_Ctt Km7 - Kilamba" },
         { provincia: "Luanda",   tipo: "online", nome: "Liceu João Beirão Nº 1504_Luanda Sul - Viana" },
         { provincia: "Luanda",   tipo: "online", nome: "Escola D Pedro V Nº 3078_Cazenga - Cazenga" },
